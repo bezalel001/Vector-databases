@@ -56,4 +56,7 @@ dependencies = [
     "wikipedia>=1.4.0",
     "seaborn>=0.13.2",
     "langchain-experimental>=0.4.0",
+    "gensim>=4.4.0",
+    "langchain-huggingface>=1.0.1",
+    "pinecone>=7.3.0",
 ]
